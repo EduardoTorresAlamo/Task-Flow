@@ -1,5 +1,3 @@
-.claude-flow/
-CLAUDE.md
 pending-insights.jsonl
 *.xcuserstate
 xcuserdata/
@@ -7,3 +5,8 @@ DerivedData/
 .DS_Store
 build/
 *.ipa
+
+# Local working notes (not part of the project)
+REVIEW_FINDINGS.md
+landing-plan.md
+.audit/
